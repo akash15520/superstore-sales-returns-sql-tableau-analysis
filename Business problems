@@ -1,0 +1,28 @@
+# Business Problem
+
+Main question: Where is Superstore losing profit, and how can it stop?
+
+Superstore sells furniture, office supplies and technology in the US. Sales may look good, but that does not mean the business is making money.
+This project finds where profit is being lost through discounts, weak products and regions, and product returns.
+
+## some business Problems which need to address so that we can answer to our main problem or identify the gaps.
+--how we start to answer this question my approach is to first find 
+1. How is the business performing overall? (sales, profit, margin)
+
+--then we find 
+2. Is the business growing, and when are the peak months?
+3. Which sub-categories sell a lot but make little or negative profit?
+4. At what discount level do orders start losing money?
+5. Which regions and states are loss-making?
+6. How many orders are returned, and how much sales value is that?
+7. Which categories, regions and ship modes have the most returns?
+8. Why do customers return products? (return reasons)
+9. How much profit is lost because of returns?
+10. Who are the best customers, and how many come back?
+11. Does shipping mode affect delivery time and returns?
+
+
+## Final goal
+Give clear recommendations to management, backed by numbers, such as discount limits, products to review, and the main return reason to fix.
+I'll use SQL and tableau to find this aanswer 
+Tools: SQL Server and Tableau
