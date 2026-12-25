@@ -17,9 +17,9 @@ I went step by step. Each step is a numbered problem in [Business problems](Busi
 
 **3. Which products lose money?** Tables, Bookcases and Supplies make a loss. Tables is the one to worry about, because it is one of the bigger sellers and still loses money. Chairs, Storage and Machines also sell well but keep very little of it as profit.
 
-**4. Do discounts play a part?** [add your finding from the discount query, in one or two plain sentences]
+**4. Do discounts play a part?** The discount query helped us know how much to discount, which is helpful overall in keeping discounts balanced between sales and profit margin.
 
-**5. Which places lose money?** [add your finding from the region and state query, in one or two plain sentences]
+**5. Which places lose money?** Central and east regions is has negative profit margin and one of the highest negative margin.
 
 **6. How much do returns add to the problem?** Returns are a small part of all orders, but one reason stands out: most orders are returned because the wrong item was sent. These orders also carry most of the profit tied up in returns, so this is the first thing to fix.
 
@@ -29,7 +29,7 @@ I went step by step. Each step is a numbered problem in [Business problems](Busi
 1. Review pricing, discounts and costs for Tables, Bookcases and Supplies.
 2. Reduce wrong-item mistakes in picking and packing, since this is the main reason for returns.
 3. Keep an eye on margin as sales grow.
-4. [add the discount limit your discount result supports]
+4. A generally desirable discount is between 15 and 25 percent; going above this results in a loss, and below this leads to fewer orders and fewer sales
 
 These are suggestions from the data. The data shows where money is lost, not always why.
 
