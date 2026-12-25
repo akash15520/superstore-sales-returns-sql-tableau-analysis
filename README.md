@@ -6,10 +6,10 @@
 Superstore sells furniture, office supplies and technology. High sales do not always mean a healthy business, because a company can sell a lot and still make little money. I wanted to find the main causes of loss: which products, which discount levels, which places and which returns hurt profit, and how that can be improved.
 
 ## Data
-Fictional sample (dummy) data, not from a real company, downloaded from Kaggle ([add link]). It has two tables: `superstore` with about 10,000 order lines from 2018 to 2021, and `returns` with the returned orders and the reason for each return. The files are in the `data/` folder.
+Fictional sample (dummy) data, not from a real company, downloaded from internet sources and later increases number of rows with AI. It has two tables: `superstore` with about 10,000 order lines from 2018 to 2021, and `returns` with the returned orders and the reason for each return. The files are in the `Retail data/` folder.
 
 ## How I reached the answer
-I went step by step. Each step is a numbered problem in [`sql/02_solution.sql`](sql/02_solution.sql), where the query, the explanation and the result are written together.
+I went step by step. Each step is a numbered problem in 'Business problems' and the query and explanation are in 'solution' file and the output result are shared in 'output screenshots' file.
 
 **1. Understanding the data.** I started by checking the size of the data, the columns, the product categories and what the returns table holds, so I knew what I could answer.
 
