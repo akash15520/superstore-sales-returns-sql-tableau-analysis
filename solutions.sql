@@ -1,4 +1,4 @@
---$My approach to solve business problems# Business problems
+--$My approach to solve business problems# 
 
 --first we check what are in our data like no. or rows there names, columns etc 
 
