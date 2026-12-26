@@ -51,7 +51,6 @@ Click the picture to open the live dashboard on Tableau Public.
 - **Profit by state:** which states make or lose money.
 - **Why orders are returned:** the number of returned orders for each reason.
 ## Files
-## Files
 - [solutions.sql](solutions.sql): all queries with explanations and results
 - [output-screenshots.pdf](output-screenshots.pdf): screenshots of the query results
 - [Business problems](Business%20problems): the questions
