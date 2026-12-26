@@ -39,7 +39,7 @@ These are suggestions from the data. The data shows where money is lost, not alw
 - A repeat customer is one with more than one order. Over four years this is an easy bar to meet.
 - The returns table has no dates, so the timing of returns could not be studied.
 ## Dashboard
-[![Superstore dashboard](Superstore%20dashboard.png)]((https://public.tableau.com/app/profile/akash.yadav5762/viz/superstoresalesandreturnsanalysis/Dashboard1?publish=yes))
+[![Superstore dashboard](superstore-dashboard.png)](https://public.tableau.com/app/profile/akash.yadav5762/viz/superstoresalesandreturnsanalysis/Dashboard1)
 
 Click the picture to open the live dashboard on Tableau Public.
 
