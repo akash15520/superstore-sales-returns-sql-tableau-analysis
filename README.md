@@ -38,7 +38,18 @@ These are suggestions from the data. The data shows where money is lost, not alw
 - A returned order is assumed to be fully refunded, so its profit counts as given up.
 - A repeat customer is one with more than one order. Over four years this is an easy bar to meet.
 - The returns table has no dates, so the timing of returns could not be studied.
+## Dashboard
+[![Superstore dashboard](superstore dashboard.png)]([YOUR-TABLEAU-LINK](https://public.tableau.com/app/profile/akash.yadav5762/viz/superstoresalesandreturnsanalysis/Dashboard1?publish=yes))
 
+Click the picture to open the live dashboard on Tableau Public.
+
+**What the dashboard shows**
+- **Business at a Glance:** total sales, profit, margin and orders.
+- **Yearly performance:** sales, profit and margin for each year, to see whether the business is growing.
+- **Sub-category profit:** how much each product group sells and whether it makes or loses money.
+- **Discount vs margin:** the profit margin at each discount level, to see where orders start losing money.
+- **Profit by state:** which states make or lose money.
+- **Why orders are returned:** the number of returned orders for each reason.
 ## Files
 ## Files
 - [solutions.sql](solutions.sql): all queries with explanations and results
